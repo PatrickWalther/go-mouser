@@ -20,8 +20,6 @@ go.work.sum
 *~
 
 # AI agents and coding assistants
-CLAUDE.md
-.claude/
 .cursorrules
 .cursor/
 .aider*
